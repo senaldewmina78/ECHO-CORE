@@ -1,22 +1,18 @@
-# ECHO CORE SYSTEM
+# ECHO CORE
+ECHO CORE is an offline-capable, AI-driven personal collaborator designed for network security monitoring and system efficiency.
 
-ECHO is an offline-capable, AI-driven personal collaborator developed by Senal Dewmina. 
-It combines network security, system monitoring, and intelligent conversational capabilities.
+## 🚀 Key Features
+- **Offline Intelligence:** Works without needing a constant internet connection.
+- **System Monitoring:** Keeps track of system processes and security logs.
+- **Personalized Collaboration:** Learns and adapts to user interaction patterns.
+- **Lightweight:** Optimized for local machine performance.
 
-## 🚀 Features
-- **ECHO-NET**: Network Security Analyzer to detect unauthorized devices.
-- **ECHO-SENSE**: Sentiment-aware conversational AI.
-- **ECHO-WATCH**: System resource monitor (CPU/RAM).
+## 🛠 Tech Stack
+- **Language:** Python
+- **AI/ML:** Custom Neural Network (Brain model)
+- **Security:** Local network analysis scripts
 
-## 🛠️ Requirements
-- Python 3.x
-- `scapy`, `psutil`, `torch`
-- Run as **Administrator** for network monitoring.
-
-## 📦 How to Use
-1. Clone the repository.
-2. Install dependencies: `pip install scapy psutil torch`
-3. Run: `python main.py`
-
-## 🛡️ License
-This project is developed by Senal Dewmina. All rights reserved.
+## 📋 How to Run
+1. Clone this repository:
+   ```bash
+   git clone [https://github.com/senaldewmina78/ECHO-CORE.git](https://github.com/senaldewmina78/ECHO-CORE.git)
